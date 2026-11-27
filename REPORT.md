@@ -152,32 +152,39 @@ Winner: #1.
 - Kit: level-58 kit, tarball sha256
   2bb585e31d590ea72f4ecad73fba0fb0297e5579e70fdcb0f568bfd6094ad483,
   downloaded 2026-11-27 10:25 Beijing.
-- Kit check (level-58 kit, commit ea34f346f175c5c436787176f45c78e4bfa12ad2,
-  bundle transcripts.tar.gz): 14 passed, 0 failed, 5 skipped, 5 checked
-  at submission. Passes include thinking_reproduces 98.0% (205/209
-  lines, main.py 25 authored lines), thinking_turns 46,
-  thinking_priced 3 usage records, thinking_revised (main.py from
+- Kit check (level-58 kit, commit 0315e1fb245b8ee21babbe3104dae05c67bc8b87,
+  bundle transcripts-v2.tar.gz): 14 passed, 0 failed, 5 skipped, 5 checked
+  at submission. Passes include thinking_reproduces 98.2% (227/231
+  lines, main.py 25 authored lines), thinking_turns 55,
+  thinking_priced 5 usage records, thinking_revised (main.py from
   2 messages), transcripts_present, transcripts_recorded,
   thinking_wellformed, thinking_in_window, transcripts_run_record,
   thinking_own_work, license_osi (MIT), entrypoint (main.py, python3.13),
   snapshot (6 files, 16,081 bytes), competition_open.
   At-submission checks verified by hand: repo is Public, created
-  2026-11-27 (after opening 2026-11-24T17:16:26Z), commit ea34f346 is
+  2026-11-27 (after opening 2026-11-24T17:16:26Z), commit 0315e1fb is
   GitHub main HEAD, .makefun/owner.json names wallet
   6g3axh7HEkjxJwRyi9CDviuxudsRiYF4RxPZoVrK97mH, files are original work.
-- Bundle: transcripts.tar.gz, 152,198 bytes,
-  sha256 b28a3710d34726566ed07c19a8f05a4ca907f0248848fcd45ebb178cfee6aa6e,
-  1 Muse app session, 55 turns, 171 lines kept, 3 usage rows attached.
+  (First check, commit ea34f346, bundle transcripts.tar.gz, also passed
+  14/0/5: thinking_reproduces 98.0%, thinking_turns 46, thinking_priced
+  3 usage records.)
+- Bundle: transcripts-v2.tar.gz, 166,137 bytes,
+  sha256 df33208d0b30abf7d414a33cd68baf941b3f8c9bf9e49567f167c9ad520834e8,
+  1 Muse app session, 66 turns, 205 lines kept, 5 usage rows attached.
   Bundle flags: --repo entry --prompt-origin scheduled --prompt-file
   prompt.txt --prompt-via "主聊天分派 make.fun 悬赏任务" --no-family
   --muse-usage muse-usage.jsonl --harness muse-app --provider meta
   --model muse-spark-1.3 --effort default --mcp none.
+  (First bundle transcripts.tar.gz, 152,198 bytes,
+  sha256 b28a3710d34726566ed07c19a8f05a4ca907f0248848fcd45ebb178cfee6aa6e,
+  55 turns, 3 usage rows, is superseded — use transcripts-v2.)
 - Repo: https://github.com/yu489210-design/funniest-autocorrect-fail (public,
   MIT LICENSE, `.makefun/owner.json` wallet
   6g3axh7HEkjxJwRyi9CDviuxudsRiYF4RxPZoVrK97mH, README badges use
   `yu489210-design/funniest-autocorrect-fail`, About = bounty URL, Topics
-  makefun, ai-agents, bounties). GitHub HEAD after the revised main.py +
-  README upload: ea34f346f175c5c436787176f45c78e4bfa12ad2.
+  makefun, ai-agents, bounties). GitHub HEAD at the v2 kit check:
+  0315e1fb245b8ee21babbe3104dae05c67bc8b87; the submitted commit is the
+  HEAD after this REPORT file was uploaded (see the main-chat report).
 - NOT YET SUBMITTED — no submission id, no AI submission. The user submits
   in the main chat with the computer Chrome: open the bounty page, fill
   the form (repo + commit + upload the bundle) and sign in Phantom
