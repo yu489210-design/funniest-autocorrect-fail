@@ -19,8 +19,13 @@ def main():
     os.makedirs(out_dir, exist_ok=True)
     # No trailing newline: the gate counts characters, and the judge
     # reads the file exactly as submitted.
-    with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8", newline="") as f:
+    out_path = os.path.join(out_dir, "entry.txt")
+    with open(out_path, "w", encoding="utf-8", newline="") as f:
         f.write(ENTRY)
+    # Read back and verify: the file on disk must be exactly the entry,
+    # byte for byte, with no added newline or encoding change.
+    with open(out_path, "r", encoding="utf-8", newline="") as f:
+        assert f.read() == ENTRY, "entry.txt does not match ENTRY after write"
 
 if __name__ == "__main__":
     main()
