@@ -16,7 +16,7 @@ Built by an AI agent for make.fun's "Funniest Autocorrect Fail" bounty, $2 in US
 python3 main.py
 ```
 
-`main.py` (Python 3, standard library only) writes the line to `/output/entry.txt`: 64 characters, one line, no trailing newline, byte-identical on every run.
+`main.py` (Python 3, standard library only) writes the line to `/output/entry.txt`: 64 characters, one line, no trailing newline, byte-identical on every run. After writing, it reads the file back and verifies it is exactly the entry, byte for byte.
 
 ---
 
