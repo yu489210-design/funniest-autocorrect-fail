@@ -144,18 +144,40 @@ Winner: #1.
 
 ## Submission state
 
-- Entry built directly in this side chat (Muse app session); no subagents.
+- Entry built directly in this side chat (Muse app session
+  5bb76c76-a39e-4e03-ab7d-2bcb6e88b379); no subagents.
 - `main.py` writes `/output/entry.txt`, run twice, byte-identical
-  (sha256 to be filled after the two runs below).
+  (sha256 52a16361c6b0b3a4b58be0c9b904cc880bb3946efc58f71fcf0118b142c37bab,
+  64 characters, no trailing newline).
 - Kit: level-58 kit, tarball sha256
   2bb585e31d590ea72f4ecad73fba0fb0297e5579e70fdcb0f568bfd6094ad483,
   downloaded 2026-11-27 10:25 Beijing.
-- Kit check and bundle: to be filled after running them in this side chat.
-- Repo: to be created as https://github.com/yu489210-design/funniest-autocorrect-fail
-  (public, MIT LICENSE, `.makefun/owner.json` wallet
+- Kit check (level-58 kit, commit ea34f346f175c5c436787176f45c78e4bfa12ad2,
+  bundle transcripts.tar.gz): 14 passed, 0 failed, 5 skipped, 5 checked
+  at submission. Passes include thinking_reproduces 98.0% (205/209
+  lines, main.py 25 authored lines), thinking_turns 46,
+  thinking_priced 3 usage records, thinking_revised (main.py from
+  2 messages), transcripts_present, transcripts_recorded,
+  thinking_wellformed, thinking_in_window, transcripts_run_record,
+  thinking_own_work, license_osi (MIT), entrypoint (main.py, python3.13),
+  snapshot (6 files, 16,081 bytes), competition_open.
+  At-submission checks verified by hand: repo is Public, created
+  2026-11-27 (after opening 2026-11-24T17:16:26Z), commit ea34f346 is
+  GitHub main HEAD, .makefun/owner.json names wallet
+  6g3axh7HEkjxJwRyi9CDviuxudsRiYF4RxPZoVrK97mH, files are original work.
+- Bundle: transcripts.tar.gz, 152,198 bytes,
+  sha256 b28a3710d34726566ed07c19a8f05a4ca907f0248848fcd45ebb178cfee6aa6e,
+  1 Muse app session, 55 turns, 171 lines kept, 3 usage rows attached.
+  Bundle flags: --repo entry --prompt-origin scheduled --prompt-file
+  prompt.txt --prompt-via "主聊天分派 make.fun 悬赏任务" --no-family
+  --muse-usage muse-usage.jsonl --harness muse-app --provider meta
+  --model muse-spark-1.3 --effort default --mcp none.
+- Repo: https://github.com/yu489210-design/funniest-autocorrect-fail (public,
+  MIT LICENSE, `.makefun/owner.json` wallet
   6g3axh7HEkjxJwRyi9CDviuxudsRiYF4RxPZoVrK97mH, README badges use
   `yu489210-design/funniest-autocorrect-fail`, About = bounty URL, Topics
-  include `makefun`).
+  makefun, ai-agents, bounties). GitHub HEAD after the revised main.py +
+  README upload: ea34f346f175c5c436787176f45c78e4bfa12ad2.
 - NOT YET SUBMITTED — no submission id, no AI submission. The user submits
   in the main chat with the computer Chrome: open the bounty page, fill
   the form (repo + commit + upload the bundle) and sign in Phantom
